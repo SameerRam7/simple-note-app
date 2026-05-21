@@ -146,8 +146,8 @@ npm run build
 |-------------|-----------|---------------------------|
 | DB_HOST     | localhost | PostgreSQL host            |
 | DB_PORT     | 5432      | PostgreSQL port            |
-| DB_USER     | postgres  | PostgreSQL user            |
-| DB_PASSWORD | postgres  | PostgreSQL password        |
+| DB_USER     | **********| PostgreSQL user            |
+| DB_PASSWORD | **********| PostgreSQL password        |
 | DB_NAME     | notesdb   | Database name              |
 | DB_SSLMODE  | disable   | SSL mode                   |
 | PORT        | 8080      | HTTP server port           |
